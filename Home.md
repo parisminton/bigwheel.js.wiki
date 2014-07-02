@@ -8,7 +8,7 @@ It exposes itself as an AMD module or can be used any of the old-fashioned ways.
 
 ### bW() and the Bigwheel object
 
-`bW()` is a constructor that returns a Bigwheel object with chainable methods. Pass it a selector string, and it'll return a `Bigwheel` object containing DOM references to the selected elements. Given ...
+`bW()` is a constructor that returns a `Bigwheel` object with chainable methods. Pass it a selector string, and it'll fetch DOM references to all the matches it finds. Given ...
 
     <section id="books">
       <ul id="mosley">
