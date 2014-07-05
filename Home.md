@@ -61,6 +61,8 @@ It exposes itself as an AMD module or can be used any of the old-fashioned ways.
 
 **css():** Set CSS properties.
 
+**find():** Matches a new set of elements within the scope of the current ones.
+
 **listenFor():** Bind and register event listeners.
 
 **parseArray():** Turns a string or an object into an array for consumption by other `bW` methods.
