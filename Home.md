@@ -33,7 +33,6 @@ It exposes itself as an AMD module or can be used any of the old-fashioned ways.
       2: li#getshorty.book,
       3: li#blues.book,
       length: 4,
-      selector: "#leonard .book",
       all: function,
       event_registry: Object,
       css: function
@@ -42,7 +41,7 @@ It exposes itself as an AMD module or can be used any of the old-fashioned ways.
 
 
 
-### Bigwheel properties
+### Properties
 
 **0...n:** The numbered properties are live DOM references for each element matched by the selector.
 
@@ -50,9 +49,11 @@ It exposes itself as an AMD module or can be used any of the old-fashioned ways.
 
 **length:** A total of the matched elements.
 
-### Bigwheel methods
 
-These operate on each of the matched elements. They all return the `Bigwheel` object itself.
+
+### Methods that return the `Bigwheel` object
+
+**addClass():** Append to an element's `classList`.
 
 **all():** Apply the given function.
 
@@ -62,6 +63,20 @@ These operate on each of the matched elements. They all return the `Bigwheel` ob
 
 **listenFor():** Bind and register event listeners.
 
+**parseArray():** Turns a string or an object into an array for consumption by other `bW` methods.
+
+**removeClass():** Truncate an element's `classList`.
+
 **stopListening():** Unbind and unregister event listeners.
+
+**wrap():** Convert a DOM reference to a `Bigwheel` object.
+
+
+
+### Methods that return a value from a single element
+
+**data():** Retrieve or set values in an element's dataset.
+
+**val():** Fetch the element's value.
 
 
