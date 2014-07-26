@@ -63,6 +63,8 @@ It exposes itself as an AMD module or can be used any of the old-fashioned ways.
 
 **find():** Matches a new set of elements within the scope of the current ones.
 
+**first():** Narrows selected elements to the first one in the set.
+
 **listenFor():** Bind and register event listeners.
 
 **parseArray():** Turns a string or an object into an array for consumption by other `bW` methods.
@@ -72,6 +74,12 @@ It exposes itself as an AMD module or can be used any of the old-fashioned ways.
 **stopListening():** Unbind and unregister event listeners.
 
 **wrap():** Convert a DOM reference to a `Bigwheel` object.
+
+
+
+### Methods that return the `BWForm` object
+
+**initForm():** Enables front-end form behavior and attaches a submit button to the selected element.
 
 
 
