@@ -45,6 +45,8 @@ It exposes itself as an AMD module or can be used any of the old-fashioned ways.
 
 **0...n:** The numbered properties are live DOM references for each element matched by the selector.
 
+Each of these elements has a `bWid` property, which stores a unique string of five random alphanumeric characters.
+
 **event_registry:** Keeps track of which event listeners are bound to which elements.
 
 **length:** A total of the matched elements.
