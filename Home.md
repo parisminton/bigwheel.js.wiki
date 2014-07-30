@@ -79,7 +79,7 @@ Each of these elements has a `bWid` property, which stores a unique string of fi
 
 
 
-### Methods that return the `BWForm` object
+### Methods that return the `BigwheelForm` object
 
 **setForm():** Enables front-end form behavior and attaches a submit button to the selected element.
 
