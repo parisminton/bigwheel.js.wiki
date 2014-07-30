@@ -69,7 +69,7 @@ Each of these elements has a `bWid` property, which stores a unique string of fi
 
 **listenFor():** Bind and register event listeners.
 
-**parseArray():** Turns a string or an object into an array for consumption by other `bW` methods.
+**remove():** Detaches selected elements from the DOM.
 
 **removeClass():** Truncate an element's `classList`.
 
@@ -81,7 +81,9 @@ Each of these elements has a `bWid` property, which stores a unique string of fi
 
 ### Methods that return the `BWForm` object
 
-**initForm():** Enables front-end form behavior and attaches a submit button to the selected element.
+**setForm():** Enables front-end form behavior and attaches a submit button to the selected element.
+
+**setRequiredFields():** Specifies which fields the form instance can't ignore.
 
 
 
