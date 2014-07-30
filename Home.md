@@ -81,6 +81,8 @@ Each of these elements has a `bWid` property, which stores a unique string of fi
 
 ### Methods that return the `BigwheelForm` object
 
+`BigwheelForm` instances can access all the properties and methods of the `Bigwheel` object, plus these:
+
 **setForm():** Enables front-end form behavior and attaches a submit button to the selected element.
 
 **setRequiredFields():** Specifies which fields the form instance can't ignore.
