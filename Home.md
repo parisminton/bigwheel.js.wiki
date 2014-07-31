@@ -69,6 +69,8 @@ Each of these elements has a `bWid` property, which stores a unique string of fi
 
 **listenFor():** Bind and register event listeners.
 
+**not():** Removes elements from the current selection.
+
 **remove():** Detaches selected elements from the DOM.
 
 **removeClass():** Truncate an element's `classList`.
