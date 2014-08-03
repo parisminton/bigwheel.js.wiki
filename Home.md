@@ -95,6 +95,6 @@ Each of these elements has a `bWid` property, which stores a unique string of fi
 
 **data():** Retrieve or set values in an element's dataset.
 
-**val():** Fetch the element's value.
+**val():** Fetch the element's value, or, given a field name, the value of that field.
 
 
