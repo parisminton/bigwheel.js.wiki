@@ -87,7 +87,7 @@ Each of these elements has a `bWid` property, which stores a unique string of fi
 
 **addCollector():** Stores custom functions for gathering form values.
 
-**setForm():** Enables front-end form behavior and attaches a submit button to the selected element.
+**setForm():** An initializer. Makes the selected element a form and assigns it a submit button.
 
 **setRequiredFields():** Specifies which fields the form instance can't ignore.
 
