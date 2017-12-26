@@ -75,6 +75,8 @@ Each of these elements has a `bWid` property, which stores a unique string of fi
 
 **removeClass():** Truncate an element's `classList`.
 
+**setAttr():** Update the attributes of matching elements.
+
 **stopListening():** Unbind and unregister event listeners.
 
 **wrap():** Convert a DOM reference to a `Bigwheel` object.
