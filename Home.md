@@ -59,7 +59,7 @@ Each of these elements has a `bWid` property, which stores a unique string of fi
 
 **all():** Apply the given function.
 
-**attr():** Update the attributes of matching elements.
+**attr():** When used as a setter, updates the attributes of matching elements. Can also be used as a getter.
 
 **before():** Insert the given element immediately before the matched element(s) in the DOM.
 
@@ -96,6 +96,8 @@ Each of these elements has a `bWid` property, which stores a unique string of fi
 
 
 ### Methods that return a value from a single element
+
+**attr():** When used as a getter, returns the value of a single attribute. Can also be used as a setter.
 
 **data():** Retrieve or set values in an element's dataset.
 
