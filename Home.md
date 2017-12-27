@@ -59,6 +59,8 @@ Each of these elements has a `bWid` property, which stores a unique string of fi
 
 **all():** Apply the given function.
 
+**attr():** Update the attributes of matching elements.
+
 **before():** Insert the given element immediately before the matched element(s) in the DOM.
 
 **css():** Set CSS properties.
@@ -74,8 +76,6 @@ Each of these elements has a `bWid` property, which stores a unique string of fi
 **remove():** Detaches selected elements from the DOM.
 
 **removeClass():** Truncate an element's `classList`.
-
-**setAttr():** Update the attributes of matching elements.
 
 **stopListening():** Unbind and unregister event listeners.
 
